@@ -1,13 +1,25 @@
 import { useState, useEffect } from 'react'
 import Card from '../components/Card'
+import { supabase } from '../client'
 
 const ReadPosts = (props) => {
 
     const [posts, setPosts] = useState([])
 
+    const fetchPosts = async () => {
+        const { data, error } = await supabase
+                .from('Posts')
+                .select('*')
+        if (error) {
+            console.log(error);
+        } else {
+            setPosts(data)
+        }
+    }    
+
     useEffect(() => {
-        setPosts(props.data)
-    }, [props])
+        fetchPosts();
+    }, [])
     
     return (
         <div className="ReadPosts">

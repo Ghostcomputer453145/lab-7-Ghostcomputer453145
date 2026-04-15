@@ -35,11 +35,11 @@ const App = () => {
   let element = useRoutes([
     {
       path: "/",
-      element:<ReadPosts data={posts}/>
+      element:<ReadPosts />
     },
     {
       path:"/edit/:id",
-      element: <EditPost data={posts} />
+      element: <EditPost />
     },
     {
       path:"/new",
