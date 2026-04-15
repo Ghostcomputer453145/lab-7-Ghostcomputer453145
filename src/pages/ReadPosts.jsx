@@ -35,6 +35,8 @@ const ReadPosts = (props) => {
                                 author={post.author}
                                 description={post.description}
                                 betCount={post.betCount}
+                                spiciness={post.spiciness}
+                                category={post.category}
                             />
                 ) : <h2>{'No Challenges Yet 😞'}</h2>
             }
