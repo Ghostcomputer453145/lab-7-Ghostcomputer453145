@@ -53,6 +53,8 @@ const App = () => {
 
       <div className="header">
         <h1>👍 Bet 1.0</h1>
+        <p><strong>Name:</strong> Yumin Jang</p>
+        <p><strong>Z Number:</strong> Z23655899</p>
         <Link to="/"><button className="headerBtn"> Explore Challenges 🔍  </button></Link>
         <Link to="/new"><button className="headerBtn"> Submit Challenge 🏆 </button></Link>
       </div>
